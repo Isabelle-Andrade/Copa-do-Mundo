@@ -1,0 +1,11 @@
+CREATE DATABASE copa_db;
+USE copa_db;
+
+CREATE TABLE selecoes(
+	id INT PRIMARY KEY AUTO_INCREMENT,
+    nome VARCHAR (100) NOT NULL,
+    grupo VARCHAR (1) NOT NULL,
+    titulos INT NOT NULL,
+    criado_em TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
