@@ -1,0 +1,35 @@
+body { 
+    font-family: Arial, sans-serif; 
+    max-width: 900px;
+    margin: 30px auto; 
+    color: rgb(0, 0, 0);
+}
+
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 20px; 
+}
+
+th, td { 
+    border: 1px solid #37772e; 
+    padding: 10px; 
+    text-align: left; 
+}
+
+a { 
+    text-decoration: none; 
+    margin-right: 8px; 
+}
+
+.btn { 
+    padding: 8px 12px; 
+    background: #ffffff; 
+    color: white; 
+    border-radius: 4px; 
+}
+
+.btn-danger { 
+    background: #dc3545; 
+}
+
